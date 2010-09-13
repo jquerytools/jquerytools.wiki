@@ -50,4 +50,4 @@ No conflicts? Tests still pass? Change still seems reasonable to you? Then move 
 
 Further information on the git rebase located at "http://book.git-scm.com/4_rebasing.html":http://book.git-scm.com/4_rebasing.html
 
-5.5 Submitting the code 
+h3. 5.5 Submitting the code 
