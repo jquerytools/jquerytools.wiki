@@ -9,7 +9,7 @@ Git is a free & open source, distributed version control system designed to hand
 
 h3. 2. Getting the code
 
-  @git clone git://github.com/jquerytools/jquerytools.git@
+<pre>git clone git://github.com/jquerytools/jquerytools.git</pre>
 
 h3. 3. pick a branch.
 
@@ -22,9 +22,9 @@ h3. 4. Running the jquery.tools test suite
 depends on the final test framework, but loading the tests in a browser will work. Coverage should include all A grade browsers.(this might be annoying for people to do, but very important). 
 
 h3. 5. Forking jquery.tools
-@git clone git://github.com/jquerytools/jquerytools.git@
-@cd jquerytools@
-@git checkout -b my_new_branch_full_of_awesome@ 
+<pre>git clone git://github.com/jquerytools/jquerytools.git
+cd jquerytools
+git checkout -b my_new_branch_full_of_awesome</pre>
 
 h3. 6. Code Writing
 
@@ -44,13 +44,13 @@ h4. 7.1. Updating your copy of jquerytools
 
 Update your copy of jQuery.tools. It is likely that other changes to jQuery.tools have happened while you were working. Go get them: 
 
-@git checkout master@
-@git pull@
+<pre>git checkout master
+git pull</pre>
 
 now apply your patch on top of the latest changes
 
-@git checkout my_new_branch_full_of_awesome@
-@git rebase master@
+<pre>git checkout my_new_branch_full_of_awesome
+git rebase master</pre>
 
 No conflicts? Tests still pass? Change still seems reasonable to you? Then move on.
 
@@ -60,8 +60,8 @@ h3. 7.2. Submitting the code
 
 h4. 7.2.1. Patch Submission
 
-@git commit -a@
-@git format-patch master --stdout > my_new_patch.diff@  
+<pre>git commit -a
+git format-patch master --stdout > my_new_patch.diff</pre>  
 
 h4. 7.2.2. Github fork/pull request cycle
 
