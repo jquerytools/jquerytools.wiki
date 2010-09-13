@@ -5,7 +5,7 @@ Let's face it: do you really need drag-and-drop, resizable windows or sortable l
 Query Tools is a collection of the most important user-interface components for today's websites.
 
 
-h2. Learning and Using
+h2. Getting Started
 
 "Demos":http://flowplayer.org/tools/demos/index.html, official "documentation":http://flowplayer.org/tools/using.html and "downloads":http://flowplayer.org/tools/download.html are available at "http://flowplayer.org/tools/":http://flowplayer.org/tools/
 
