@@ -1,4 +1,4 @@
-h1. jQuery.tools
+h1.  jQuery.tools
 
 h2. Getting Involved
 "Reporting an Issue":https://github.com/jquerytools/jquerytools/wikis/reporting-an-issue
