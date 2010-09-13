@@ -1,15 +1,13 @@
 !{margin: 0px 0px 4em 10px; float: right;}http://static.flowplayer.org/tools/img/hero/index.jpg!
 
-<div style="float:left; width: 270px; position: relative;">
 Let's face it: do you really need drag-and-drop, resizable windows or sortable lists in your web applications? Websites are not desktop applications. They are different.
-</div>
 
-<div style="float:left;width:270px;">This library weighs 5.72 Kb. Query Tools is a collection of the most important user-interface components for today's websites.
-</div>
+Query Tools is a collection of the most important user-interface components for today's websites.
+
 
 h2. Learning and Using
 
-Demos, guides, official documentation and downloads are available at "http://flowplayer.org/tools/":http://flowplayer.org/tools/
+"Demos":http://flowplayer.org/tools/demos/index.html, official "documentation":http://flowplayer.org/tools/using.html and "downloads":http://flowplayer.org/tools/download.html are available at "http://flowplayer.org/tools/":http://flowplayer.org/tools/
 
 h2. Getting Involved
 
