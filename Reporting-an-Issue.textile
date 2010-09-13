@@ -1,4 +1,4 @@
-If you’ve found a problem in jquery.tools, your next step should be opening a ticket at the repositories github issue "tracker":https://github.com/jquerytools/jquerytools/issues. 
+If you’ve found a problem in jquery.tools, your next step should be opening a ticket at the repositories github "issue tracker":https://github.com/jquerytools/jquerytools/issues. 
 
 h2. Ticket Guidelines
 
