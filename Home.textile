@@ -1,5 +1,6 @@
 h1.  jQuery.tools
 
+!{margin: 0px 0px 4em 10px; float: right;}http://flowplayer.org/tools/img/hero/index.jpg!
 jQuery Tools is a collection of the most important user-interface components for today's websites. This single JavaScript file weighs only
 
 h2. Getting Involved
