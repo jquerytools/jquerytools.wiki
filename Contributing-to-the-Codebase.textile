@@ -30,8 +30,12 @@ h3. 6. Code Writing
 
 h4. 6.1 Testing
 
-h4. 6.2 New Feature
+All code changes, fixes, refactorings, and additions require adequate test coverage. This is to ensure the stability of the code base, and that future contributions do not break current features.
+ 
+Read about our testin requirements.
 
+h4. 6.2 New Feature
+ 
 h3. 7. Re-integration
 
 h4. 7.1 Updating your copy of jquerytools
