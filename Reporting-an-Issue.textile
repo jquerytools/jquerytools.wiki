@@ -1,6 +1,6 @@
-If you’ve found a problem in jquery.tools, you can start by submitting an to the repositories github issue tracker:https://github.com/jquerytools/jquerytools/issues. 
+If you’ve found a problem in jquery.tools, you can start by submitting an to the repositories github issue "tracker":https://github.com/jquerytools/jquerytools/issues. 
 
-At the minimum, your issue ticket <b>must</b> include a title and descriptive text the issue. You should include as much relevant information as possible. If possible, an example of the failing code should be included, and ideally a failing unit test.
+At the minimum, your issue ticket <b>must</b> include a title and descriptive text the issue. You should include as much relevant information as possible. If possible, an example of the failing code should be included, and ideally a failing unit test which isolates the issue.
 
 
  
