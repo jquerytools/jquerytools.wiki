@@ -9,7 +9,7 @@ Let's face it: do you really need drag-and-drop, resizable windows or sortable l
 
 h2. Learning and Using
 
-"http://flowplayer.org/tools/":http://flowplayer.org/tools/
+Demos, guides, official documentation and downloads are available at "http://flowplayer.org/tools/":http://flowplayer.org/tools/
 
 h2. Getting Involved
 
