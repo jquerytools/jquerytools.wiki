@@ -1,6 +1,6 @@
 h3. 1. Installing the require software
 
-h4. 1.1.Git
+h4. 1.1. Git
 
 Git is a free & open source, distributed version control system designed to handle everything from small to very large projects with speed and efficiency. The distributed nature of git allows for optimal collaboration, and as such is the SCM of choice for the jquery.tools project.
 
@@ -11,15 +11,15 @@ h3. 2. Getting the code
 
 <pre>git clone git://github.com/jquerytools/jquerytools.git</pre>
 
-h3. 3. pick a branch.
+h3. 3. Pick a branch
 
-we may have more then 1 active branch. aka 1.2 , and 1.1.2
+We may have more then 1 active branch, aka 1.2 and 1.1.2:
 <pre>git branch --track 1-1-2-stable origin/1-1-2-stable
 git checkout 1-1-2-stable</pre>
 
 h3. 4. Running the jquery.tools test suite
 
-depends on the final test framework, but loading the tests in a browser will work. Coverage should include all A grade browsers.(this might be annoying for people to do, but very important). 
+Depends on the final test framework, but loading the tests in a browser will work. Coverage should include all A grade browsers (this might be annoying for people to do, but is very important). 
 
 h3. 5. Forking jquery.tools
 <pre>git clone git://github.com/jquerytools/jquerytools.git
@@ -32,7 +32,7 @@ h4. 6.1. Testing
 
 All code changes, fixes, refactorings, and additions require adequate test coverage. This is to ensure the stability of the code base, and that future contributions do not break current features.
 
-Read about our testin requirements.
+Read about our testing requirements.
 
 h4. 6.2. New Features and Code additions
 
@@ -47,7 +47,7 @@ Update your copy of jQuery.tools. It is likely that other changes to jQuery.tool
 <pre>git checkout master
 git pull</pre>
 
-now apply your patch on top of the latest changes
+Now apply your patch on top of the latest changes:
 
 <pre>git checkout my_new_branch_full_of_awesome
 git rebase master</pre>
