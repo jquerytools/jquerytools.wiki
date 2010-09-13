@@ -7,9 +7,17 @@ Git is a free & open source, distributed version control system designed to hand
 "Download & Resources":http://git-scm.com/
 "Book":http://book.git-scm.com/
 
-h3, 2. Getting the code
+h3. 2. Getting the code
 
   @git clone git://github.com/jquerytools/jquerytools.git@
+
+h3. 3 pick a branch.
+
+we may have more then 1 active branch. aka 1.2 , and 1.1.2
+@git branch --track 1-1-2-stable origin/1-1-2-stable@
+@git checkout 1-1-2-stable@
+
+ 
 
 
  
