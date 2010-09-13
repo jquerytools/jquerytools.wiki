@@ -34,7 +34,9 @@ All code changes, fixes, refactorings, and additions require adequate test cover
  
 Read about our testin requirements.
 
-h4. 6.2 New Feature
+h4. 6.2 New Features and Code additions
+
+The jQuery.tools team welcomes code additions and features. The new additions <b>must</b> conform to the projects direction and philosophy, generally accepted javascript best pattern idioms.
  
 h3. 7. Re-integration
 
