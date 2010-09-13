@@ -29,6 +29,7 @@ h3. 5. Forking jquery.tools
 h3. 6. Code Writing
 
 h4. 6.1 Testing
+
 h4. 6.2 New Feature
 
 h3. 7. Re-integration
