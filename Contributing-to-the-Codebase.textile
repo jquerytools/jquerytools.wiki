@@ -7,7 +7,7 @@ Git is a free & open source, distributed version control system designed to hand
 "Download & Resources":http://git-scm.com/
 "Book":http://book.git-scm.com/
 
-h3. 2. a Getting the code
+h3. 2. Getting the code
 
   @git clone git://github.com/jquerytools/jquerytools.git@
 
