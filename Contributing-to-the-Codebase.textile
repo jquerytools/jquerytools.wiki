@@ -2,5 +2,7 @@ h3. 1. Installing the require software
 
 h4. git
 
+Git is a free & open source, distributed version control system designed to handle everything from small to very large projects with speed and efficiency. The distributed nature of git allows for optimal collaboration, and as such is the SCM of choice for the jquery.tools project.
+
 "Download & Resources":http://git-scm.com/
 "Book":http://book.git-scm.com/
