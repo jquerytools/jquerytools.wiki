@@ -7,6 +7,10 @@ Let's face it: do you really need drag-and-drop, resizable windows or sortable l
 <div style="float:left;width:270px;">This library weighs 5.72 Kb. Query Tools is a collection of the most important user-interface components for today's websites.
 </div>
 
+h2. Learn
+
+http://flowplayer.org/tools/
+
 h2. Getting Involved
 
 "Reporting an Issue":https://github.com/jquerytools/jquerytools/wikis/reporting-an-issue
