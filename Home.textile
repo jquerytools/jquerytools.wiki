@@ -1,6 +1,7 @@
 h1.  jQuery.tools
 
-.h2{clear:both} Getting Involved
+h2. Getting Involved
+
 "Reporting an Issue":https://github.com/jquerytools/jquerytools/wikis/reporting-an-issue
 "Fixing an Issue":https://github.com/jquerytools/jquerytools/wikis/fixing-an-issue
 "Contributing Code":https://github.com/jquerytools/jquerytools/wikis/contributing-to-the-codebase
