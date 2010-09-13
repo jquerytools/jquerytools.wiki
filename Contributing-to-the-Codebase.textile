@@ -7,7 +7,7 @@ Git is a free & open source, distributed version control system designed to hand
 "Download & Resources":http://git-scm.com/
 "Book":http://book.git-scm.com/
 
-h3. 2. Getting the code
+h3. 2.a Getting the code
 
   @git clone git://github.com/jquerytools/jquerytools.git@
 
@@ -17,7 +17,14 @@ we may have more then 1 active branch. aka 1.2 , and 1.1.2
 @git branch --track 1-1-2-stable origin/1-1-2-stable@
 @git checkout 1-1-2-stable@
 
- 
+h3. 4 Running the jquery.tools test suite
+
+depends on the final test framework, but loading the tests in a browser will work. Coverage should include all A grade browsers.(this might be annoying for people to do, but very important). 
+
+h3. Forking jquery.tools
+@git clone git://github.com/jquerytools/jquerytools.git@
+@cd jquerytools@
+@git checkout -b my_new_branch_full_of_awesome@ 
 
 
  
