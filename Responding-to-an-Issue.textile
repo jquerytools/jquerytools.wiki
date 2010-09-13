@@ -1,4 +1,4 @@
-As suggested in "Reporting an Issue": , their are suggested minimal criteria set in place for issue submission, if those criteria have not all been met their are steps that should be followed until the minimal criteria has been met.
+As suggested in "Reporting an Issue":https://github.com/jquerytools/jquerytools/wikis/reporting-an-issue , their are suggested minimal criteria set in place for issue submission, if those criteria have not all been met their are steps that should be followed until the minimal criteria has been met.
 
 h3. 1. Title and Description
 
