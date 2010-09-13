@@ -1,5 +1,6 @@
 h3. 1. Installing the require software
 
 h4. git
+
 "Download & Resources":http://git-scm.com/
 "Book":http://book.git-scm.com/
