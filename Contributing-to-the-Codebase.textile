@@ -60,6 +60,9 @@ h3. 7.2 Submitting the code
 
 h4. 7.2.1 Patch Submission
 
+@git commit -a@
+@git format-patch master --stdout > my_new_patch.diff@  
+
 h4. 7.2.2 Github fork/pull request cycle
 
-We also accept code submissions via the Github fork/pull request cycle. Which is discussed at length here "http://github.com/guides/pull-requests":http://github.com/guides/pull-requests
+We also accept code submissions via the Github fork/pull request cycle. Which is discussed at length: "http://github.com/guides/pull-requests":http://github.com/guides/pull-requests
