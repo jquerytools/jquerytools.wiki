@@ -1,6 +1,11 @@
 !{margin: 0px 0px 4em 10px; float: right;}http://static.flowplayer.org/tools/img/hero/index.jpg!
-jQuery Tools is a collection of the most important user-interface components for today's websites. This single JavaScript file weighs only
-
+<div style="float:left; width: 270px; position: relative;">
+Let's face it: do you really need drag-and-drop, resizable windows or sortable lists in your web applications? Websites are not desktop applications. They are different.
+</div>
+<div style="float:left; width: 270px; position: relative;">
+jQuery Tools is a collection of the most important user-interface components for today's websites. 
+</div>
+<br style="clear:both"/>
 h2. Getting Involved
 
 "Reporting an Issue":https://github.com/jquerytools/jquerytools/wikis/reporting-an-issue
