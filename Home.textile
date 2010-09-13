@@ -1,1 +1,6 @@
-Welcome to the jQuery-Tools wiki!
+jQuery.tools
+
+"Reporting an Issue":https://github.com/jquerytools/jquerytools/wikis/reporting-an-issue
+"Fixing an Issue":https://github.com/jquerytools/jquerytools/wikis/fixing-an-issue
+"Contributing Code":https://github.com/jquerytools/jquerytools/wikis/contributing-to-the-codebase
+"Contributing Documentation":https://github.com/jquerytools/jquerytools/wikis/contributing-to-the-documentation
