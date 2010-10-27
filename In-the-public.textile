@@ -1,3 +1,3 @@
 Here's some projects that are using jQuery TOOLS:
 
-h2. "Opal":http://www.hulihanapplications.com/projects/opal
+h3. "Opal":http://www.hulihanapplications.com/projects/opal - A robust, open source Item Listings Application written in Ruby on Rails.
