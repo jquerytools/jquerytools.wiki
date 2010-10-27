@@ -16,3 +16,4 @@ h2. Getting Involved
 "Contributing Code":https://github.com/jquerytools/jquerytools/wikis/contributing-to-the-codebase
 "Writing a Unit Test":https://github.com/jquerytools/jquerytools/wikis/writing-a-unit-test
 "Contributing Documentation":https://github.com/jquerytools/jquerytools/wikis/contributing-to-the-documentation
+"Projects Using jQuery Tools":https://github.com/jquerytools/jquerytools/wikis/in-the-public
