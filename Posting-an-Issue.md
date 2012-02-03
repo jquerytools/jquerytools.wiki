@@ -13,7 +13,10 @@ As mentioned above, providing a fiddle for us so we can see the issue at hand is
 Once you learn how to use it, you are ready to create the fiddle. We have created a fiddle which you'll need to fork off. The fiddle has the version of jQuery we are supporting and the dev version of all the jQuery code (it may be called dev but it is actually stable). Anyway, here are the instructions:
 
 1. Go here and create a fork of this fiddle: http://jsfiddle.net/duclet/ezmE5/
-2. Add in any other resource you need.
+2. Add in any other resource you need. The fiddle contains the links to add the jQuery Tools script so you can remove any that you don't need.
 3. Add in HTML and JavaScript that will demonstrate your problem/question.
 4. Click Run and check to make sure it can be replicated. If you cannot replicate it, it means the issue has already been fixed or there is some other code unrelated to jQuery Tools that is causing the problem.
 5. After verifying it can be replicated, click on Save.
+
+### Some Gotchas with JS Fiddle
+1. When you add resources, they are displayed in lexical order. As such, if you want the order to be displayed correctly, you'll need to add them in the HTML block or create a file with the dependency in the correct order.
