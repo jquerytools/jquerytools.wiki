@@ -4,19 +4,16 @@ Found a bug? Want to have a new feature? Just got a question you are sure about?
 ### Guidelines for Posting an Issue
 1. First, search thru the Issues Tracker to see if something has already been posted. If it has, feel free to comment on the issue to provide any further insights. If not, then continue on to create a new issue.
 2. Please describe the issue as clearly as you can. Provide detailed steps of how to replicate the issue.
-3. Go to jsfiddle.net and post in sample code that demonstrate the issue. This is REQUIRED and not optional if you are reporting a bug or asking a question. Refer the the guidelines for setting up a fiddle below on what you'll need to provide.
-
-**Remember, we will NOT investigate any issues that is not clearly detailed or is missing a fiddle. If you don't know how to set up a fiddle, read up on it and follow the guidelines below as well. We are not being paid for any of this work so we expect that you'll put up some effort in trying to set things up so we can reproduce your issue.**
+3. If it is a bug or question that have to do with code, we require that you post an example of that in a fiddle at JSFiddle.net so we can exam it. **It is a REQUIREMENT that the fiddle be present or else we will just simply mark the issue as incomplete and no one will look into it**. We do this for free and it takes time and effort. We expect that for the effort it will take us to look into the issue, you'll take the effort to learn how to use JS Fiddle and set us up with an example that we can test with.
+4. Once you have a fiddle, post a link to it in the issue and wait for a response.
 
 ### Guidelines for Creating a JS Fiddle
-1. Go to www.jsfiddle.net
-2. On the left menu where it asks you to choose the framework, choose the latest version of jQuery (at the time of this latest update to this document, it is jQuery 1.7.1).
-3. Click on Add Resources.
-4. Create a new tab and go here: https://github.com/jquerytools/jquerytools/tree/dev
-5. Navigate to the script you are using with the issue.
-6. Click on the raw link.
-7. Copy the raw link to the input field on JS Fiddle and click the plus symbol.
-8. Add in any other required resources to make the example work.
-9. Click on Run and see if you can replicate the issue.
-10. If you can, click on Save and the page will reload with a new URL.
-11. Copy that URL to the ticket.
+As mentioned above, providing a fiddle for us so we can see the issue at hand is not only beneficial but **required** if you are expecting to get any help. If you have never heard or not us it before, then you'll need to learn how to use it. But don't worry, it is extremely simple and easy to use. They even have some very good documentation on it. You can read thru those documentation here: http://doc.jsfiddle.net/
+
+Once you learn how to use it, you are ready to create the fiddle. We have created a fiddle which you'll need to fork off. The fiddle has the version of jQuery we are supporting and the dev version of all the jQuery code (it may be called dev but it is actually stable). Anyway, here are the instructions:
+
+1. Go here and create a fork of this fiddle: http://jsfiddle.net/duclet/ezmE5/
+2. Add in any other resource you need.
+3. Add in HTML and JavaScript that will demonstrate your problem/question.
+4. Click Run and check to make sure it can be replicated. If you cannot replicate it, it means the issue has already been fixed or there is some other code unrelated to jQuery Tools that is causing the problem.
+5. After verifying it can be replicated, click on Save.
