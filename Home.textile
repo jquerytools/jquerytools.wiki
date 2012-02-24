@@ -11,7 +11,7 @@ h2. Getting Started
 
 h2. Getting Involved
 
-"Reporting an Issue":https://github.com/jquerytools/jquerytools/wikis/reporting-an-issue
+"Reporting an Issue":https://github.com/jquerytools/jquerytools/wiki/Posting-an-Issue
 "Fixing an Issue":https://github.com/jquerytools/jquerytools/wikis/fixing-an-issue
 "Contributing Code":https://github.com/jquerytools/jquerytools/wikis/contributing-to-the-codebase
 "Writing a Unit Test":https://github.com/jquerytools/jquerytools/wikis/writing-a-unit-test
