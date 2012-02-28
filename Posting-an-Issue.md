@@ -18,5 +18,7 @@ Once you learn how to use it, you are ready to create the fiddle. We have create
 4. Click Run and check to make sure it can be replicated. If you cannot replicate it, it means the issue has already been fixed or there is some other code unrelated to jQuery Tools that is causing the problem.
 5. After verifying it can be replicated, click on Save.
 
+**Be sure to only include in the bare minimum in your fiddle. Don't just copy your entire code and expect us to look at it. We want to make sure it contains only the minimum code and that it isn't influenced by any other libraries you may be using.**
+
 ### Some Gotchas with JsFiddle
 1. When you add resources, they are displayed in lexical order. As such, if you want the order to be displayed correctly, you'll need to add them in the HTML block or create a file with the dependency in the correct order.
