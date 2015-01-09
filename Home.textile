@@ -7,7 +7,7 @@ jQuery Tools is a collection of the most important user-interface components for
 
 h2. Getting Started
 
-"Demos":http://jquerytools.org/demos/index.html, "official documentation":http://fjquerytools.org/documentation.html and "downloads":http://jquerytools.org/download/ are available at "http://jquerytools.org/":http://jquerytools.org/
+"Demos":http://jquerytools.org/demos/index.html, "official documentation":http://jquerytools.org/documentation.html and "downloads":http://jquerytools.org/download/ are available at "http://jquerytools.org/":http://jquerytools.org/
 
 h2. Getting Involved
 
